@@ -1,1 +1,1 @@
-Welcome to the blog-renewal wiki!
+[삽질기 꼬우](https://github.com/3jins/blog-renewal/wiki/%EC%82%BD%EC%A7%88%EA%B8%B0)
